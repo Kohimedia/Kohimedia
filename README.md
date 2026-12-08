@@ -36,4 +36,3 @@ Digital studio in Penang, Malaysia — websites, web apps, e-commerce, AI automa
 - Facebook: [facebook.com/kohimedia](https://facebook.com/kohimedia)
 - Instagram: [instagram.com/kohimedia](https://instagram.com/kohimedia)
 - LinkedIn: [linkedin.com/company/kohimedia](https://linkedin.com/company/kohimedia)
-- X: [twitter.com/kohimedia](https://twitter.com/kohimedia)
