@@ -27,7 +27,7 @@ Digital studio in Penang, Malaysia — websites, web apps, e-commerce, AI automa
 
 ## Open source
 
-[Kohi Agent Skills](https://github.com/Kohimedia/agent-skills) — 39 free, MIT-licensed Agent Skills for Malaysian businesses, built for Claude Code, OpenAI Codex, and OpenCode.
+[Kohi Agent Skills](https://github.com/Kohimedia/agent-skills) — 49 free, MIT-licensed Agent Skills for Malaysian businesses, built for Claude Code, OpenAI Codex, and OpenCode.
 
 ## Contact
 
